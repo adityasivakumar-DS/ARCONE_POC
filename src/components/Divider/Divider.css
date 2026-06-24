@@ -1,0 +1,36 @@
+.arc-divider {
+  border: 0;
+  color: var(--arc-color-text-muted);
+  font-family: var(--arc-font-family);
+}
+.arc-divider--horizontal {
+  width: 100%;
+  border-top: 1px solid var(--arc-color-border);
+}
+.arc-divider--vertical {
+  align-self: stretch;
+  border-left: 1px solid var(--arc-color-border);
+  min-height: 1em;
+}
+.arc-divider--dashed.arc-divider--horizontal {
+  border-top-style: dashed;
+}
+.arc-divider--dashed.arc-divider--vertical {
+  border-left-style: dashed;
+}
+
+/* Labeled variant overrides the simple border line */
+.arc-divider--labeled {
+  border: 0;
+  display: flex;
+  align-items: center;
+  gap: var(--arc-space-3);
+  font-size: var(--arc-font-size-sm);
+}
+.arc-divider--labeled .arc-divider__line {
+  flex: 1;
+  border-top: 1px solid var(--arc-color-border);
+}
+.arc-divider--labeled.arc-divider--dashed .arc-divider__line {
+  border-top-style: dashed;
+}

@@ -1,0 +1,44 @@
+.arc-scrollbar {
+  scrollbar-width: auto;
+  scrollbar-color: var(--arc-color-border-strong) transparent;
+}
+.arc-scrollbar--vertical {
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+.arc-scrollbar--horizontal {
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+.arc-scrollbar--both {
+  overflow: auto;
+}
+.arc-scrollbar--thin {
+  scrollbar-width: thin;
+}
+
+/* WebKit */
+.arc-scrollbar::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+.arc-scrollbar--thin::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+.arc-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.arc-scrollbar::-webkit-scrollbar-thumb {
+  background: var(--arc-color-border-strong);
+  border-radius: var(--arc-radius-pill);
+  border: 3px solid transparent;
+  background-clip: content-box;
+}
+.arc-scrollbar--thin::-webkit-scrollbar-thumb {
+  border-width: 2px;
+}
+.arc-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: var(--arc-color-text-muted);
+  background-clip: content-box;
+}

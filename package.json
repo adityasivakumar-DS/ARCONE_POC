@@ -1,0 +1,42 @@
+{
+  "name": "arcone-design-system",
+  "version": "3.1.0",
+  "description": "ArcOne Design System (V3.1) — React + TypeScript component library, mapped to Figma via Code Connect.",
+  "type": "module",
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "src"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "figma:connect": "figma connect publish",
+    "figma:connect:dev": "figma connect"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
+  },
+  "devDependencies": {
+    "@figma/code-connect": "^1.3.0",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "typescript": "^5.5.4",
+    "vite": "^5.4.0"
+  },
+  "keywords": [
+    "design-system",
+    "arcone",
+    "react",
+    "figma",
+    "code-connect"
+  ],
+  "license": "UNLICENSED"
+}

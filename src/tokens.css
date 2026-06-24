@@ -1,0 +1,58 @@
+/* ArcOne Design System — Design Tokens (V3.1)
+ * Baseline token set. Values can be re-synced from Figma variables. */
+:root {
+  /* Color — brand */
+  --arc-color-primary: #2563eb;
+  --arc-color-primary-hover: #1d4ed8;
+  --arc-color-primary-active: #1e40af;
+  --arc-color-on-primary: #ffffff;
+
+  /* Color — neutral */
+  --arc-color-surface: #ffffff;
+  --arc-color-surface-muted: #f5f6f8;
+  --arc-color-border: #d6dae0;
+  --arc-color-border-strong: #9aa1ab;
+  --arc-color-text: #1a1d21;
+  --arc-color-text-muted: #5b626b;
+  --arc-color-text-disabled: #a3a8af;
+
+  /* Color — feedback */
+  --arc-color-info: #2563eb;
+  --arc-color-success: #16a34a;
+  --arc-color-warning: #d97706;
+  --arc-color-danger: #dc2626;
+  --arc-color-info-surface: #eff5ff;
+  --arc-color-success-surface: #ecfdf3;
+  --arc-color-warning-surface: #fffaeb;
+  --arc-color-danger-surface: #fef3f2;
+
+  /* Spacing */
+  --arc-space-1: 4px;
+  --arc-space-2: 8px;
+  --arc-space-3: 12px;
+  --arc-space-4: 16px;
+  --arc-space-5: 24px;
+  --arc-space-6: 32px;
+
+  /* Radius */
+  --arc-radius-sm: 4px;
+  --arc-radius-md: 8px;
+  --arc-radius-lg: 12px;
+  --arc-radius-pill: 999px;
+
+  /* Typography */
+  --arc-font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --arc-font-size-sm: 13px;
+  --arc-font-size-md: 14px;
+  --arc-font-size-lg: 16px;
+  --arc-font-weight-regular: 400;
+  --arc-font-weight-medium: 500;
+  --arc-font-weight-semibold: 600;
+
+  /* Elevation */
+  --arc-shadow-sm: 0 1px 2px rgba(16, 24, 40, 0.06);
+  --arc-shadow-md: 0 4px 12px rgba(16, 24, 40, 0.1);
+
+  /* Motion */
+  --arc-transition: 150ms ease;
+}

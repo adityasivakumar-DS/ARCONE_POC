@@ -1,0 +1,57 @@
+.arc-tabs {
+  display: inline-flex;
+  font-family: var(--arc-font-family);
+  gap: var(--arc-space-1);
+}
+.arc-tabs--underline {
+  border-bottom: 1px solid var(--arc-color-border);
+  gap: var(--arc-space-4);
+}
+.arc-tabs__tab {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--arc-space-2);
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: var(--arc-font-size-md);
+  font-weight: var(--arc-font-weight-medium);
+  color: var(--arc-color-text-muted);
+  transition: color var(--arc-transition), background var(--arc-transition);
+}
+.arc-tabs__tab:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.arc-tabs__icon {
+  display: inline-flex;
+  align-items: center;
+}
+
+/* Underline variant */
+.arc-tabs--underline .arc-tabs__tab {
+  padding: var(--arc-space-3) var(--arc-space-1);
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
+}
+.arc-tabs--underline .arc-tabs__tab:hover {
+  color: var(--arc-color-text);
+}
+.arc-tabs--underline .arc-tabs__tab--active {
+  color: var(--arc-color-primary);
+  border-bottom-color: var(--arc-color-primary);
+}
+
+/* Pill variant */
+.arc-tabs--pill .arc-tabs__tab {
+  padding: var(--arc-space-2) var(--arc-space-3);
+  border-radius: var(--arc-radius-pill);
+}
+.arc-tabs--pill .arc-tabs__tab:hover {
+  background: var(--arc-color-surface-muted);
+  color: var(--arc-color-text);
+}
+.arc-tabs--pill .arc-tabs__tab--active {
+  background: var(--arc-color-primary);
+  color: var(--arc-color-on-primary);
+}
